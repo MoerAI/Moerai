@@ -87,7 +87,11 @@ Property | Data
 
 ---
 ### 📈 GitHub Activity Graph:
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MoerAI&theme=github)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green-animate.svg" />
+  <img src="profile-3d-contrib/profile-green-animate.svg" alt="3D GitHub Activity Graph" />
+</picture>
 ---
 ### 🤖 agentic AI usage
 [![Tokscale Stats](https://tokscale.ai/api/embed/MoerAI/svg?sort=cost&compact=1&rank=percent&tokens=compact&cost=compact)](https://tokscale.ai/u/MoerAI)
