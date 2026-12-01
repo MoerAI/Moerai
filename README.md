@@ -28,7 +28,7 @@ Was CEO @ ABLE (2017.11 ~ 2019.08)
 
 ---
 ### 🏆 Achievement
-Global PIUDA Project Grand Final, Special Award 2026 (ICT Innovation Square, Osaka Univ. FICCT)
+<a href ="https://www.etnews.com/20261130000080">Global PIUDA Project Grand Final, Special Award</a> 2026 (ICT Innovation Square, Osaka Univ. FICCT)
 
 <a href ="https://easy-dance.vercel.app/">Global PIUDA Project Honam Final 1st</a> 2026 (Ministry of Science and ICT)
 
