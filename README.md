@@ -2,17 +2,18 @@
 
 I'm SungSoo Park, building AI agent infrastructure for real work.
 
-I'm an oh-my-openagent maintainer and an OpenClaw contributor.
+I'm an <a href ="https://github.com/code-yeongyu/oh-my-openagent">oh-my-openagent</a>(⭐71K) maintainer and an <a href ="https://github.com/openclaw/openclaw">OpenClaw</a>(⭐396K) contributor.
 
-[![Facebook Badge](https://img.shields.io/badge/-Facebook-3b5998?style=flat-square&logo=facebook&logoColor=white&link=https://www.facebook.com/MayTryArk/)](https://www.facebook.com/sungsuu.park/)
+[![LinkedIn Badge](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=LinkedIn&logoColor=white&link=https://www.linkedin.com/in/park-sungsoo/)](https://www.linkedin.com/in/park-sungsoo/)
 [![Instagram Badge](https://img.shields.io/badge/-Instagram-8a3ab9?style=flat-square&logo=Instagram&logoColor=white&link=http://instagram.com/bae.jiun)](https://www.instagram.com/kr_toto/?hl=ko)
 [![GitHub Badge](https://img.shields.io/badge/-GitHub-333?style=flat-square&logo=GitHub&logoColor=white&link=https://www.github.com/Moerai)](https://www.github.com/Moerai)
+[![Website Badge](https://img.shields.io/badge/-Website-111111?style=flat-square&logo=googlechrome&logoColor=white&link=https://moerai.kr)](https://moerai.kr)
 [![Gmail Badge](https://img.shields.io/badge/-Gmail-B23121?style=flat-square&logo=Gmail&logoColor=white&link=mailto:utilForever@gmail.com)](mailto:friendnt@g.skku.edu)
 
 ---
 ### 💼 Career
 
-Now I'm an AI Agent Infrastructure Engineer @ COSMAX AX Innovation Team (2026.10 ~ )
+Now I'm an AI Agent Infrastructure Engineer @ <a href ="https://www.cosmax.com/en/">COSMAX</a> AX Innovation Team (2026.10 ~ )
 
 Was AI Researcher @ <a href ="https://www.kisane.com/eng/main/main.html"> KISAN Electronics Co., Ltd.</a> (2025.02 ~ 2026.09)
 
@@ -75,13 +76,13 @@ Start-up competition 1st 2017 (Seoul Business Agency)
 (AS) Computer Software Engineering @ DongYangMirae Univ.
 
 ---
+### 🤖 AI agent usage
+[![Tokscale Stats](https://tokscale.ai/api/embed/MoerAI/svg?sort=cost&compact=1&rank=percent&tokens=compact&cost=compact)](https://tokscale.ai/u/MoerAI)
+
+---
 ### 📈 GitHub Activity Graph:
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green-animate.svg" />
   <img src="profile-3d-contrib/profile-green-animate.svg" alt="3D GitHub Activity Graph" />
 </picture>
-
----
-### 🤖 agentic AI usage
-[![Tokscale Stats](https://tokscale.ai/api/embed/MoerAI/svg?sort=cost&compact=1&rank=percent&tokens=compact&cost=compact)](https://tokscale.ai/u/MoerAI)
