@@ -77,7 +77,7 @@ Start-up competition 1st 2017 (Seoul Business Agency)
 
 ---
 ### 🤖 AI agent usage
-[![Tokscale Stats](https://tokscale.ai/api/embed/MoerAI/svg?sort=cost&compact=1&rank=percent&tokens=compact&cost=compact)](https://tokscale.ai/u/MoerAI)
+[![Tokscale Stats](https://tokscale.ai/api/embed/MoerAI/svg?compact=1&rank=percent&tokens=compact&cost=compact)](https://tokscale.ai/u/MoerAI)
 
 ---
 ### 📈 GitHub Activity Graph:
